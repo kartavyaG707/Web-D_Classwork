@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product grid</title>
+  <style>
+    .grid-container {
+      display: grid;
+      grid-template-columns:repeat(4, 1fr); /* 4 equal columns */
+      gap: 10px; /* space between grid items */
+      
+    }
+
+    .grid-item {
+      background-color: #c4bec5;
+      border: 1px solid #fefbfb;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: sans-serif;
+    }
+    
+
+    .grid-item h3
+    .grid-item p {
+      margin 4px 0;
+    }
+   
+  </style>
+</head>
+    <body>
+
+  <div class="grid-container">
+    <div class="grid-item" >
+     <img src="Attack on Titan.jpg" width="180px" height="70px">
+     <b align="center">Product 1</b>
+     <p align="center"><i>High quality items</i></p>
+     <p class="price" align="center">Price: $10</p>
+    </div>
+
+
+    <div class="grid-item" >2</div>
+    <div class="grid-item" >3</div>
+    <div class="grid-item" >4</div>
+
+    <!-- This is the 4th item, which naturally falls into Row 2, Col 1 -->
+    
+    
+
+    
+  </div>
+
+</body>
+</html>
