@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #222;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 28px;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+    }
+
+    .nav-links a,
+    .nav-actions a {
+      color: #f1f1f1;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-actions a:hover {
+      color: #bbb;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-weight: bold;
+    }
+
+    /* Hamburger Icon (hidden on desktop) */
+    .menu-toggle {
+      display: none;
+      font-size: 1.6rem;
+      background: none;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* Main Content */
+    .content {
+      padding: 20px 28px;
+    }
+
+    .content h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .content p {
+      font-size: 1.05rem;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links,
+      .nav-actions {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #222;
+        padding: 12px 0;
+        text-align: center;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+      }
+
+      .nav-links.active,
+      .nav-actions.active {
+        display: flex;
+      }
+
+      .nav-links {
+        gap: 14px;
+        border-top: 1px solid #444;
+        margin-top: 12px;
+      }
+
+      .nav-actions {
+        gap: 14px;
+        border-top: 1px solid #333;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">ShopEase</a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+      &#9776;
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="img.jpeg">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions" id="nav-actions">
+      <a href="#">Cart &#128722;</a>
+      <a href="#">Login</a>
+    </div>
+  </header>
+
+  <main class="content">
+    <h1>Welcome to ShopEase!</h1>
+    <p>Your one-stop destination for all shopping needs.</p>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+    const navActions = document.getElementById("nav-actions");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      navActions.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
